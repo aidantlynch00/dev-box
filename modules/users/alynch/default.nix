@@ -11,6 +11,9 @@
       ];
     };
 
-    nix.settings.allowed-users = [ "alynch" ];
+    nix.settings = {
+      allowed-users = [ "alynch" ];
+      trusted-users = [ "alynch" ];
+    };
   };
 }
