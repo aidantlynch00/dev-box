@@ -13,6 +13,7 @@
 
   flake.nixosModules.chicane = { lib, pkgs, ... }: {
     imports = with self.nixosModules; [
+      stable-kernel
       limine
       plymouth
       core
