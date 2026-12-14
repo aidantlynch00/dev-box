@@ -24,5 +24,8 @@
       gparted
       parted
     ];
+
+    # enable drive automount
+    services.udisks2.enable = true;
   };
 }
