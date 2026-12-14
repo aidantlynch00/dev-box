@@ -4,8 +4,7 @@
     hardware.bluetooth = {
       enable = true;
       powerOnBoot = true;
-      # show device battery
-      settings.General.Experimental = true;
+      settings.General.Experimental = true; # show device battery
     };
   };
 }
