@@ -22,6 +22,7 @@
       ly
       desktop
       wayland
+      gaming
       mango
       alynch
     ];

@@ -4,10 +4,13 @@
   {
     imports = with self.nixosModules; [
       browser
-      time
+      files
       media
-      printing
+      messaging
       notifications
+      printing
+      time
+      xdg
     ];
 
     services.libinput.enable = true;
