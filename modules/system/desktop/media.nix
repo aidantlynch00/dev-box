@@ -10,7 +10,6 @@
       ffmpeg
       imv
       mpv
-      kdePackages.okular
       playerctl
       wiremix
 
