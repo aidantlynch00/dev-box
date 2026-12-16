@@ -4,6 +4,7 @@
   {
     imports = with self.nixosModules; [
       browser
+      desktop-apps
       files
       media
       messaging
