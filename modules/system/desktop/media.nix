@@ -12,6 +12,7 @@
       mpv
       playerctl
       wiremix
+      spotify
 
       # gstreamer
       gst_all_1.gstreamer
@@ -20,6 +21,9 @@
       gst_all_1.gst-plugins-bad
       gst_all_1.gst-libav
     ];
+
+    # open port for spotify connect
+    networking.firewall.allowedUDPPorts = [ 5353 ];
 
     xdg.mime = {
       enable = true;
