@@ -8,5 +8,10 @@
       gnome-sound-recorder
       snapshot
     ];
+
+    programs.localsend = {
+      enable = true;
+      openFirewall = true;
+    };
   };
 }
